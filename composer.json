@@ -22,7 +22,7 @@
     },
     "require-dev": {
         "ork/phpcs": "^3.0.1",
-        "phpstan/phpstan": ">=2.1.51",
+        "phpstan/phpstan": ">=2.1.54",
         "rector/rector": ">=2.4.2",
         "roave/security-advisories": "dev-master",
         "phpcompatibility/php-compatibility": "^10.0.0@dev"
