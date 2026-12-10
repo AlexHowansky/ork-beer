@@ -15,15 +15,15 @@
         "php": "^8.4",
         "ork/csv": "^2.3.0",
         "geocoder-php/google-maps-provider": "^4.8.0",
-        "guzzlehttp/guzzle": "^7.16.1"
+        "guzzlehttp/guzzle": "^7.17.5"
     },
     "suggest": {
         "ext-zip": "Needed to create KMZ files."
     },
     "require-dev": {
         "ork/phpcs": "^3.0.2",
-        "phpstan/phpstan": ">=2.3.5",
-        "rector/rector": ">=2.8.4",
+        "phpstan/phpstan": ">=2.4.0",
+        "rector/rector": ">=2.9.4",
         "roave/security-advisories": "dev-master",
         "phpcompatibility/php-compatibility": "^10.0.0@dev"
     },
